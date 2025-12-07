@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CalculatorWithFunctions/CalculatorWithFunctions.csproj" />
+  <Project Path="DisplayArrayElementsFunctions/DisplayArrayElementsFunctions.csproj" />
+  <Project Path="Week7Functions/Week7Functions.csproj" />
+</Solution>
